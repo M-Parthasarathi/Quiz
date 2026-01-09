@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Website</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="auth-section">
+        <h2>Quiz Login</h2>
+        <input type="text" id="username" placeholder="Enter Username" required/>
+        <input type="password" id="password" placeholder="Enter Password" required/>
+        <button id="loginBtn">Login</button>
+        <button id="signupBtn">Sign Up</button>
+        <p id="authMsg"></p>
+    </div>
+
+    <div id="quiz-section" class="hidden">
+        <div class="header">
+            <h2>Welcome, <span id="userDisplay"></span></h2>
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+        <div id="question-container">
+            <h3 id="question"></h3>
+            <div id="options"></div>
+            <button id="nextBtn">Next</button>
+        </div>
+
+        <div id="result" class="hidden">
+            <h3>Your Score: <span id="score"></span></h3>
+            <h4>Highest Score: <span id="highScore"></span></h4>
+            <button id="restartBtn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

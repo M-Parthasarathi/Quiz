@@ -1,0 +1,68 @@
+body
+{
+  font-family: 'Segoe UI', sans-serif;
+  background: whitesmoke;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.hidden
+{
+  display: none;
+}
+#auth-section, #quiz-section
+{
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 450px;
+  text-align: center;
+}
+#auth-section h2:hover
+{
+  transform: scaleX(1.5);
+  transition: 2s;
+}
+input
+{
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid grey;
+  border-radius: 5px;
+}
+input:hover
+{
+  transform: scale(1.1);
+  transition: 2s;
+}
+button
+{
+  background: green;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover
+{
+  background: blue;
+  transform: scale(1.1);
+  transition: 2s;
+}
+#options button
+{
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+.header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
